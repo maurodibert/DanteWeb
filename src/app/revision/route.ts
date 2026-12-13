@@ -1,12 +1,14 @@
-// GET /revision: el listado para revisar obra por obra, detrás de una contraseña.
+// GET /revision: la revisión de obras y PDFs, detrás de una contraseña.
+// Sin parámetros, la vista simple para Dante; con ?completo, el listado entero.
 import { autorizado, leerPagina, SIN_CACHE } from "@/lib/revision";
 
 const html = (cuerpo: string, status = 200) =>
   new Response(cuerpo, { status, headers: { ...SIN_CACHE, "Content-Type": "text/html; charset=utf-8" } });
 
 export async function GET(req: Request) {
-  if (!(await autorizado())) return html(login(new URL(req.url).searchParams.has("error")));
-  const pagina = await leerPagina();
+  const q = new URL(req.url).searchParams;
+  if (!(await autorizado())) return html(login(q.has("error")));
+  const pagina = await leerPagina(q.has("completo") ? "completo" : "dante");
   return pagina ? html(pagina) : html("<p>El listado todavía no está cargado.</p>", 503);
 }
 

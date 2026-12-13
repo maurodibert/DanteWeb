@@ -1,6 +1,7 @@
-// Sube la página de /revision al Blob privado (revision/listado.html).
-// Se genera con ../../Contenido/listado-web.py; no va en el repo porque el repo
-// es público y la página tiene los links a todos los PDFs.
+// Sube las páginas de /revision al Blob privado: revision/listado.html (listado
+// completo, generado con ../../Contenido/listado-web.py) y revision/dante.html
+// (vista simple, con ../../Contenido/revision-dante.py). No van en el repo porque
+// el repo es público y las páginas tienen los links a todos los PDFs.
 //
 //   node --env-file=.env.local scripts/subir-listado.mjs            sube la página
 //   node --env-file=.env.local scripts/subir-listado.mjs --sembrar  además carga lo
@@ -14,7 +15,8 @@ const C = path.resolve("../../Contenido");
 const opts = { access: "private", addRandomSuffix: false, allowOverwrite: true };
 
 await put("revision/listado.html", await readFile(path.join(C, "listado-web.html")), { ...opts, contentType: "text/html; charset=utf-8" });
-console.log("página subida");
+await put("revision/dante.html", await readFile(path.join(C, "dante.html")), { ...opts, contentType: "text/html; charset=utf-8" });
+console.log("páginas subidas");
 
 if (process.argv.includes("--sembrar")) {
   const db = JSON.parse(await readFile(path.join(C, "decisiones-obras.json"), "utf8"));

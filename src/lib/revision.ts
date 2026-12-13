@@ -3,7 +3,8 @@
 //
 // La página (HTML con los datos de las obras) y lo que se marca en ella viven
 // en el Blob privado, no en el repo, porque el repo es público:
-//   revision/listado.html          la página
+//   revision/dante.html            la vista simple para Dante (/revision)
+//   revision/listado.html          el listado completo (/revision?completo)
 //   revision/db/<colección>.json   lo marcado: { [id]: datos }
 //   revision/subidos/<id>.pdf      PDFs que se suben desde la página
 import { createHash, timingSafeEqual } from "node:crypto";
@@ -46,8 +47,9 @@ async function leer(pathname: string) {
   return { texto: await new Response(r.stream).text(), etag: r.blob.etag.replace(/^W\//, "") };
 }
 
-export async function leerPagina() {
-  return (await leer("revision/listado.html"))?.texto ?? null;
+/** "dante": la vista simple, una obra por pantalla. "completo": el listado entero con filtros. */
+export async function leerPagina(cual: "dante" | "completo") {
+  return (await leer(cual === "dante" ? "revision/dante.html" : "revision/listado.html"))?.texto ?? null;
 }
 
 const rutaColeccion = (c: Coleccion) => `revision/db/${c}.json`;
