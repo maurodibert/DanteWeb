@@ -25,6 +25,7 @@ type CartCtx = {
   bag: BagItem[];
   add: (slug: string, q: number) => void;
   remove: (slug: string) => void;
+  clear: () => void;
   panelOpen: boolean;
   setPanelOpen: (open: boolean) => void;
 };
@@ -71,6 +72,7 @@ export function Providers({ lang, children }: { lang: Lang; children: React.Reac
       save(found ? bag.map((b) => (b.slug === slug ? { ...b, q: b.q + q } : b)) : [...bag, { slug, q }]);
     },
     remove: (slug) => save(bag.filter((b) => b.slug !== slug)),
+    clear: () => save([]),
     panelOpen,
     setPanelOpen,
   };
