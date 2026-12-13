@@ -1,7 +1,7 @@
 // POST /api/pedido/capturar  { orderId }  →  { url }  (página de descarga)
 // Cobra la orden que el comprador aprobó en PayPal, verifica que lo cobrado
 // sea lo que corresponde y manda el correo con el link de descarga.
-import { capturarOrden, verificarPagada } from "@/lib/paypal";
+import { capturarOrden, pagoPendiente, verificarPagada } from "@/lib/paypal";
 import { tokenDescarga } from "@/lib/pedido";
 import { mandarDescarga } from "@/lib/mail";
 
@@ -15,6 +15,11 @@ export async function POST(req: Request) {
     console.error("[pedido/capturar]", orderId, r.error);
     // INSTRUMENT_DECLINED: la tarjeta fue rechazada; PayPal deja elegir otro medio.
     return Response.json({ error: r.error }, { status: r.error === "INSTRUMENT_DECLINED" ? 402 : 422 });
+  }
+  if (pagoPendiente(r.orden)) {
+    // Se cobró pero PayPal lo dejó en revisión: no entregamos todavía. Queda en el log para resolverlo a mano.
+    console.error("[pedido/capturar] pago pendiente", orderId, JSON.stringify(r.orden.purchase_units?.[0]?.payments).slice(0, 300));
+    return Response.json({ error: "PENDIENTE" }, { status: 409 });
   }
   const pago = verificarPagada(r.orden);
   if (!pago) {

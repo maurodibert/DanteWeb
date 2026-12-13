@@ -154,6 +154,11 @@ function PayPalButtons() {
               setMsg({ k: "err", txt: ctx.current.t("payDeclined") });
               return actions.restart();
             }
+            if (r.status === 409) {
+              ctx.current.clear();
+              setMsg({ k: "info", txt: ctx.current.t("payPending") });
+              return;
+            }
             if (!r.ok || !j.url) {
               setMsg({ k: "err", txt: ctx.current.t("payErr") });
               return;

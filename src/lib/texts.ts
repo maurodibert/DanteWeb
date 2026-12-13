@@ -46,7 +46,7 @@ export const T={es:{nHome:"Inicio",nCat:"Catálogo",nBio:"Dante",nCon:"Contacto"
  extT:"Esta obra la edita",extB:"No se vende acá: se consigue en la web de la editorial.",
  empty:"Todavía no elegiste ninguna obra.",items:"obras",cps:"copias",total:"Total",
  pay:"Pagar con PayPal",rm:"Quitar",mailn:"Te mandamos los PDFs apenas se confirme el pago.",yourOrder:"Tu pedido",
- paying:"Confirmando el pago…",payErr:"No se pudo completar el pago. No se te cobró nada; tu pedido sigue acá para intentarlo de nuevo.",payCancel:"Cancelaste el pago. Tu pedido sigue acá.",payDeclined:"PayPal rechazó ese medio de pago. Prueba con otro.",
+ paying:"Confirmando el pago…",payErr:"No se pudo completar el pago. No se te cobró nada; tu pedido sigue acá para intentarlo de nuevo.",payCancel:"Cancelaste el pago. Tu pedido sigue acá.",payDeclined:"PayPal rechazó ese medio de pago. Prueba con otro.",payPending:"PayPal recibió tu pago pero lo dejó en revisión. Apenas se confirme te mandamos las partituras por correo; si en un día no llegan, escríbenos a contacto@danteandreo.com.",
  dlTag:"Compra confirmada",dlTitle:"Tus partituras",dlLead:"Gracias por tu compra. Te mandamos también este enlace por correo. Descarga los PDF y guárdalos: el enlace funciona hasta el",
  dlCopies:"copias autorizadas",dlFile:"Descargar",dlLic:"Cada copia autoriza a un cantor: puedes imprimir esa cantidad de copias de cada obra.",dlOrder:"Número de pedido de PayPal",
  dlBadT:"Este enlace no sirve",dlBad:"El enlace está incompleto o fue modificado. Usa el del correo que te llegó.",dlOldT:"Este enlace venció",dlOld:"Los enlaces de descarga duran 7 días. Escríbenos con tu número de pedido de PayPal y te mandamos uno nuevo.",dlWrite:"Escribir a contacto@danteandreo.com"},
@@ -88,7 +88,7 @@ export const T={es:{nHome:"Inicio",nCat:"Catálogo",nBio:"Dante",nCon:"Contacto"
  extT:"Published by",extB:"Not sold here: available from the publisher's site.",
  empty:"You haven't picked any works yet.",items:"works",cps:"copies",total:"Total",
  pay:"Pay with PayPal",rm:"Remove",mailn:"We email the PDFs as soon as payment clears.",yourOrder:"Your order",
- paying:"Confirming payment…",payErr:"The payment could not be completed. You were not charged; your order is still here to try again.",payCancel:"You cancelled the payment. Your order is still here.",payDeclined:"PayPal declined that payment method. Try another one.",
+ paying:"Confirming payment…",payErr:"The payment could not be completed. You were not charged; your order is still here to try again.",payCancel:"You cancelled the payment. Your order is still here.",payDeclined:"PayPal declined that payment method. Try another one.",payPending:"PayPal received your payment but put it under review. As soon as it clears we will email you the scores; if they have not arrived within a day, write to contacto@danteandreo.com.",
  dlTag:"Purchase confirmed",dlTitle:"Your scores",dlLead:"Thank you for your purchase. We also emailed you this link. Download the PDFs and keep them: the link works until",
  dlCopies:"authorised copies",dlFile:"Download",dlLic:"Each copy authorises one singer: you may print that many copies of each work.",dlOrder:"PayPal order number",
  dlBadT:"This link doesn't work",dlBad:"The link is incomplete or was modified. Use the one in the email you received.",dlOldT:"This link has expired",dlOld:"Download links last 7 days. Write to us with your PayPal order number and we'll send you a new one.",dlWrite:"Write to contacto@danteandreo.com"}};

@@ -98,7 +98,8 @@ export async function verOrden(id: string): Promise<OrdenPayPal | null> {
 /** Captura la orden. Si ya estaba capturada (doble click, reintento), devuelve la orden igual. */
 export async function capturarOrden(id: string): Promise<{ orden: OrdenPayPal; nueva: boolean } | { error: string }> {
   const { ok, j } = await llamar(`/v2/checkout/orders/${encodeURIComponent(id)}/capture`, { method: "POST", body: "{}" });
-  if (ok) return { orden: j, nueva: true };
+  // La respuesta de la captura no trae los ítems: releemos la orden completa.
+  if (ok) return { orden: (await verOrden(id)) ?? j, nueva: true };
   const issue = j?.details?.[0]?.issue as string | undefined;
   if (issue === "ORDER_ALREADY_CAPTURED") {
     const orden = await verOrden(id);
@@ -111,6 +112,9 @@ export async function capturarOrden(id: string): Promise<{ orden: OrdenPayPal; n
  * La orden está pagada y lo cobrado coincide con los precios de la web.
  * Devuelve las líneas (slug + copias) o null.
  */
+/** El cobro quedó en revisión (p. ej. la cuenta del vendedor tiene que aceptar la moneda a mano). */
+export const pagoPendiente = (o: OrdenPayPal) => o.purchase_units?.[0]?.payments?.captures?.[0]?.status === "PENDING";
+
 export function verificarPagada(o: OrdenPayPal) {
   if (o.status !== "COMPLETED") return null;
   const pu = o.purchase_units?.[0];
