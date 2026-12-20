@@ -3466,6 +3466,20 @@
   "publisherUrl": null
  },
  {
+  "ref": "337",
+  "title": "Puer natus est (Cantata de Navidad)",
+  "voicing": "SATB-SATB + Orquesta de maderas",
+  "textAuthor": "Texto litúrgico",
+  "language": "Latín",
+  "difficulty": 3,
+  "duration": "28:00",
+  "year": 2012,
+  "forSale": true,
+  "publisher": null,
+  "slug": "puer-natus-est-cantata-de-navidad-maderas",
+  "publisherUrl": null
+ },
+ {
   "ref": "132",
   "title": "Salve Regina",
   "voicing": "SMATB-SMATB",
