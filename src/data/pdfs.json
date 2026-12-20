@@ -25,8 +25,12 @@
  ],
  "suenan-las-campanas": [
   {
-   "nombre": "Suenan las campanas.pdf",
-   "pathname": "obras/suenan-las-campanas/Suenan las campanas.pdf"
+   "nombre": "Suenan las campanas (SA a capella).pdf",
+   "pathname": "obras/suenan-las-campanas/Suenan las campanas (SA a capella).pdf"
+  },
+  {
+   "nombre": "Suenan las campanas (SAT con piano).pdf",
+   "pathname": "obras/suenan-las-campanas/Suenan las campanas (SAT con piano).pdf"
   }
  ],
  "ave-mariasa-cello-y-piano": [
@@ -81,12 +85,6 @@
   {
    "nombre": "Mi burrito sabanero (con piano) - 2.pdf",
    "pathname": "obras/mi-burrito-sabanero-sa-piano/Mi burrito sabanero (con piano) - 2.pdf"
-  }
- ],
- "suenan-las-campanas-sa-con-piano": [
-  {
-   "nombre": "suenan-las-campanas-sa-con-piano.pdf",
-   "pathname": "obras/suenan-las-campanas-sa-con-piano/suenan-las-campanas-sa-con-piano.pdf"
   }
  ],
  "nostalgias-saatb": [
@@ -1353,12 +1351,6 @@
   {
    "nombre": "Concordando (V1-V2-Viola- Cello y piano).pdf",
    "pathname": "obras/concordando/Concordando (V1-V2-Viola- Cello y piano).pdf"
-  }
- ],
- "suenan-las-campanas-sat-piano": [
-  {
-   "nombre": "Suenan las campanas (S A T con piano) - 2.pdf",
-   "pathname": "obras/suenan-las-campanas-sat-piano/Suenan las campanas (S A T con piano) - 2.pdf"
   }
  ],
  "pater-noster-version-breve-satb-orquesta-de-cuerdas": [

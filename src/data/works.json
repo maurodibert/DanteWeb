@@ -72,7 +72,7 @@
  {
   "ref": "235",
   "title": "Suenan las campanas",
-  "voicing": "SA",
+  "voicing": "SA · SA + Piano · SAT + Piano",
   "textAuthor": "Villancico tradicional de Norteamérica",
   "language": "Castellano",
   "difficulty": 1,
@@ -223,21 +223,6 @@
   "publisher": null,
   "slug": "mi-burrito-sabanero-sa-piano",
   "publisherUrl": null
- },
- {
-  "ref": "322",
-  "title": "Suenan las campanas",
-  "voicing": "SA + piano",
-  "textAuthor": "Villancico tradicional de Norteamérica",
-  "language": "Castellano",
-  "difficulty": 1,
-  "duration": "1:00",
-  "year": 2019,
-  "forSale": true,
-  "publisher": null,
-  "slug": "suenan-las-campanas-sa-con-piano",
-  "publisherUrl": null,
-  "pendiente": true
  },
  {
   "ref": "262",
@@ -4387,20 +4372,6 @@
   "forSale": true,
   "publisher": null,
   "slug": "concordando",
-  "publisherUrl": null
- },
- {
-  "ref": "333",
-  "title": "Suenan las campanas",
-  "voicing": "SAT + piano",
-  "textAuthor": "Villancico tradicional de Norteamérica",
-  "language": "Castellano",
-  "difficulty": 1,
-  "duration": null,
-  "year": null,
-  "forSale": true,
-  "publisher": null,
-  "slug": "suenan-las-campanas-sat-piano",
   "publisherUrl": null
  },
  {
