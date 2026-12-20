@@ -64,16 +64,11 @@ export function topVoicings(n = 5): [string, number][] {
   return Object.entries(c).sort((a, b) => b[1] - a[1]).slice(0, n);
 }
 
-// Primera página de partitura que se muestra en la ficha. Solo hay 4 fotos
-// reales; el resto usa una de ellas como muestra (igual que el prototipo).
-const SHEETS = [
-  "/img/sh-el-mar-la-mar-1.jpg",
-  "/img/sh-amor-de-mis-entranas-1.jpg",
-  "/img/sh-dejadme-a-ras-del-mar-1.jpg",
-  "/img/sh-retablo-extremeno-1.jpg",
-];
-const REAL: Record<string, number> = { "el-mar-la-mar": 0, "amor-de-mis-entranas": 1, "dejadme-a-ras-del-mar": 2, "retablo-extremeno": 3 };
-export const sheetOf = (w: Work) => SHEETS[REAL[w.slug] ?? WORKS.indexOf(w) % SHEETS.length];
+// Primera página real de la partitura de cada obra a la venta, sacada de su
+// PDF (public/img/primera/<slug>.jpg). Las obras de editorial no tienen.
+import primeras from "@/data/primeras.json";
+const PRIMERAS = new Set(primeras as string[]);
+export const sheetOf = (w: Work) => (PRIMERAS.has(w.slug) ? `/img/primera/${w.slug}.jpg` : null);
 
 // Grabaciones y videos por obra, por slug. k: "v" video, "a" audio.
 // Ej: "el-mar-la-mar": [{ k: "v", t: "Camerata Lacunensis · Tenerife 2019", u: "https://youtu.be/xxxx" }]

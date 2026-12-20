@@ -60,10 +60,12 @@ export function WorkModal({ work: w, onClose }: { work: Work; onClose: () => voi
           <button className="xx" onClick={onClose} aria-label="Cerrar">
             ×
           </button>
-          <div className="box">
-            <div className="pg">
-              <Image src={sheetOf(w)} alt={w.title} width={620} height={878} />
-            </div>
+          <div className={`box${sheetOf(w) ? "" : " sola"}`}>
+            {sheetOf(w) && (
+              <div className="pg">
+                <Image src={sheetOf(w)!} alt={`Primera página de ${w.title}`} width={620} height={878} />
+              </div>
+            )}
             <div className="sd">
               <p className="kicker">Nº {w.ref || "—"}</p>
               <h2>{w.title}</h2>
