@@ -21,6 +21,7 @@ export type Work = {
   publisher: string | null;
   slug: string;
   publisherUrl: string | null;
+  pendiente?: boolean; // a la venta pero con el PDF en revisión: se ve, no se puede comprar
   collection?: string; // colección editorial a la que pertenece, p. ej. "Cinco villancicos andaluces"
 };
 

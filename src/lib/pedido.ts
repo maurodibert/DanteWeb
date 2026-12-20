@@ -36,7 +36,7 @@ export function lineasDesde(items: unknown): Linea[] | string {
     const q = it?.q;
     if (!Number.isInteger(q) || q < 1 || q > MAX_COPIAS) return `cantidad inválida: ${slug}`;
     const work = WORKS.find((w) => w.slug === slug);
-    if (!work || !work.forSale || !PDFS[slug]?.length) return `obra no disponible: ${slug}`;
+    if (!work || !work.forSale || work.pendiente || !PDFS[slug]?.length) return `obra no disponible: ${slug}`;
     if (vistas.has(slug)) return `obra repetida: ${slug}`;
     vistas.add(slug);
     lineas.push({ work, q, unit: unitPrice(q) });

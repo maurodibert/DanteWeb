@@ -81,7 +81,8 @@
   "forSale": true,
   "publisher": null,
   "slug": "suenan-las-campanas",
-  "publisherUrl": null
+  "publisherUrl": null,
+  "pendiente": true
  },
  {
   "ref": "109",
@@ -235,7 +236,8 @@
   "forSale": true,
   "publisher": null,
   "slug": "suenan-las-campanas-sa-con-piano",
-  "publisherUrl": null
+  "publisherUrl": null,
+  "pendiente": true
  },
  {
   "ref": "262",
@@ -3362,7 +3364,8 @@
   "forSale": true,
   "publisher": null,
   "slug": "una-pandereta-suena-sma-piano",
-  "publisherUrl": null
+  "publisherUrl": null,
+  "pendiente": true
  },
  {
   "ref": "231",
@@ -3885,7 +3888,7 @@
  {
   "ref": "180",
   "title": "Stabat Mater",
-  "voicing": "SSA-SATB-SATB+Solos SAB",
+  "voicing": "SSA - SATB - SATB + Órgano",
   "textAuthor": "Texto litúrgico",
   "language": "Latín",
   "difficulty": 3,
@@ -4025,7 +4028,7 @@
  {
   "ref": "191",
   "title": "Ave Maria (Vocalia I) Femina I",
-  "voicing": "SSMMAA",
+  "voicing": "SSAA",
   "textAuthor": "Liturgia cristiana",
   "language": "Latín",
   "difficulty": 3,
@@ -4039,7 +4042,7 @@
  {
   "ref": "192",
   "title": "Ave Maria (Vocalia II) Femina II",
-  "voicing": "SSMMAA",
+  "voicing": "SSAA",
   "textAuthor": "Liturgia cristiana",
   "language": "Latín",
   "difficulty": 3,
@@ -4263,7 +4266,7 @@
  {
   "ref": "198",
   "title": "La arenosa",
-  "voicing": "TTBB",
+  "voicing": "TTB",
   "textAuthor": "Castilla y Leguizamón",
   "language": "Castellano",
   "difficulty": 3,

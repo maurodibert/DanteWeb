@@ -104,7 +104,9 @@ export function WorkModal({ work: w, onClose }: { work: Work; onClose: () => voi
                 </div>
               )}
 
-              {w.forSale ? (
+              {w.forSale && w.pendiente ? (
+                <p className="fine" style={{ marginTop: 24, fontSize: 14 }}>{t("soon")}</p>
+              ) : w.forSale ? (
                 <>
                   {/* En mobile la aclaración va acá arriba y la barra de compra queda fija abajo. */}
                   <p className="fine mfine">{t("hint")}</p>
